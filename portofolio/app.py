@@ -84,6 +84,19 @@ SKILLS = [
 
 PROJECTS = [
     {
+        "title": "Website PT Nuha Berkah Abadi",
+        "category": "Company Profile • Web Design",
+        "year": "2026",
+        "description": (
+            "Website company profile dan katalog produk seafood frozen premium untuk "
+            "memperkenalkan perusahaan, menampilkan pilihan produk, serta memudahkan "
+            "pelanggan menghubungi perusahaan melalui WhatsApp."
+        ),
+        "tools": ["Web Design", "UI/UX", "Responsive Design", "WhatsApp Integration"],
+        "image": "https://nuhaberkahabadi.com/nuha-berkah-abadi-website/images/salmon-portion.JPG",
+        "demo": "https://nuhaberkahabadi.com/",
+    },
+    {
         "title": "Game Edukasi Pancasila",
         "category": "UI/UX • Game • Multimedia",
         "year": "2026",
